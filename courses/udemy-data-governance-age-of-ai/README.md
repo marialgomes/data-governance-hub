@@ -27,4 +27,4 @@ Master AI-Powered Data Governance, GenAI Governance, and Build Enterprise-Ready 
 
 | # | Module | Folder |
 |---|--------|--------|
-| 1 | Data Governance Foundations | [notes.md](./01-data-governance-foundations/notes.md) |
+| 1 | Data Governance Foundations | [01-data-governance-foundations](./01-data-governance-foundations/) |
